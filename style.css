@@ -1,0 +1,266 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101810;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    background: #101810;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #a4e639;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a4e639;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+    linear-gradient(90deg, rgba(10,20,10,.95), rgba(10,20,10,.35)),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 60px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero-content > p:not(.tagline) {
+    color: #dddddd;
+    margin-bottom: 30px;
+}
+
+.tagline {
+    color: #a4e639;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a4e639;
+    color: #101810;
+    padding: 13px 27px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+.section {
+    padding: 85px 9%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 35px;
+    margin: 12px 0 20px;
+}
+
+.section-intro {
+    color: #cccccc;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #1c291c;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #a4e639;
+    margin: 15px;
+}
+
+.card p {
+    padding: 0 20px;
+    color: #dddddd;
+}
+
+.nutrition {
+    background: #1c291c;
+}
+
+.nutrition-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    text-align: left;
+}
+
+.nutrition-content img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.nutrition-content h2 {
+    font-size: 36px;
+}
+
+.nutrition-content p {
+    color: #dddddd;
+}
+
+.tips {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.tips article {
+    background: #1c291c;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.tips h3 {
+    color: #a4e639;
+    margin-bottom: 10px;
+}
+
+.contact {
+    background: #1c291c;
+}
+
+.share {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.share button,
+.share a {
+    background: #a4e639;
+    color: #101810;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #090f09;
+    color: #cccccc;
+}
+
+footer a {
+    color: #a4e639;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .cards,
+    .tips,
+    .nutrition-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+}
